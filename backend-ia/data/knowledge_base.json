@@ -1,0 +1,72 @@
+{
+  "shipping": {
+    "title": "Politique d'expédition",
+    "content": "Nos délais de livraison dépendent de votre localisation et du vendeur :\n- Tunisie : 1 à 3 jours ouvrables\n- Pays Maghreb : 3 à 7 jours ouvrables\n- Europe : 7 à 15 jours ouvrables\n- International : 14 à 30 jours ouvrables\n\nLes délais commencent après le traitement de la commande (généralement 24h).",
+    "keywords": ["livraison", "expédition", "délai", "shipping", "delivery", "où", "quand", "combien de temps", "tunisie", "maghreb"]
+  },
+  "returns": {
+    "title": "Politique de retour",
+    "content": "Vous avez 30 jours pour retourner un article depuis sa réception.\n\nConditions :\n- L'article doit être neuf, non utilisé et dans son emballage d'origine\n- Tous les accessoires d'origine doivent être inclus\n- Les articles personnalisés ne peuvent pas être retournés\n\nPour initier un retour, contactez le vendeur via votre commande.",
+    "keywords": ["retour", "retourner", "remboursement", "30 jours", "return", "refund", "rééchanger"]
+  },
+  "payment": {
+    "title": "Moyens de paiement",
+    "content": "BizShoppy accepte uniquement ClickToPay pour les paiements.\n\nClickToPay offre :\n- Paiement sécurisé par carte bancaire\n- Pas d'abonnement requis\n- Protection contre la fraude\n- Paiement en une ou plusieurs fois selon disponibilité\n\nTous les paiements sont sécurisés et vos données bancaires ne sont pas stockées sur nos serveurs.",
+    "keywords": ["paiement", "payer", "carte", "visa", "mastercard", "paypal", "moyen", "payment", "pay"]
+  },
+  "contact_vendor": {
+    "title": "Contacter un vendeur",
+    "content": "Pour contacter directement un vendeur :\n\n1. Allez sur votre commande ou le profil du vendeur\n2. Cliquez sur 'Contacter le vendeur'\n3. Envoyez votre message\n4. Le vendeur vous répondra généralement dans les 24 à 48 heures\n\nPour les questions urgentes, vérifiez que le vendeur a un numéro de téléphone publié.",
+    "keywords": ["contacter", "vendeur", "message", "support", "contact", "help", "aide"]
+  },
+  "order_tracking": {
+    "title": "Suivre ma commande",
+    "content": "Pour suivre votre commande :\n\n1. Connectez-vous à votre compte BizShoppy\n2. Allez à 'Mes commandes'\n3. Cliquez sur la commande à suivre\n4. Vous verrez le statut et le numéro de suivi (si disponible)\n5. Cliquez sur le lien de suivi pour plus de détails\n\nVous recevez également des mises à jour par email.",
+    "keywords": ["suivre", "commande", "statut", "suivi", "où", "tracking", "status", "order"]
+  },
+  "create_account": {
+    "title": "Créer un compte",
+    "content": "Pour créer un compte BizShoppy :\n\n1. Cliquez sur 'S'inscrire' en haut du site\n2. Entrez votre email et un mot de passe sécurisé\n3. Confirmez votre email via le lien envoyé\n4. Complétez votre profil avec vos coordonnées\n5. Vous êtes prêt à acheter !\n\nL'inscription est gratuite et prend moins de 2 minutes.",
+    "keywords": ["créer", "compte", "inscription", "inscrire", "register", "signup", "nouveau"]
+  },
+  "seller_registration": {
+    "title": "Devenir vendeur",
+    "content": "Pour vendre sur BizShoppy :\n\n1. Accédez à 'Devenir vendeur' en bas du site\n2. Remplissez le formulaire d'inscription vendeur\n3. Vérifiez votre identité et vos documents commerciaux\n4. Configurez votre boutique\n5. Ajoutez vos produits\n6. Commencez à vendre !\n\nLa vérification prend généralement 24 à 48 heures.",
+    "keywords": ["vendeur", "vendre", "boutique", "seller", "shop", "business", "commerce"]
+  },
+  "account_security": {
+    "title": "Sécurité du compte",
+    "content": "Pour sécuriser votre compte :\n\n1. Utilisez un mot de passe fort (au moins 12 caractères)\n2. Activez l'authentification à deux facteurs\n3. Ne partagez votre mot de passe avec personne\n4. Ne cliquez pas sur les liens suspects\n5. Changez votre mot de passe régulièrement\n\nSi vous oubliez votre mot de passe, utilisez l'option 'Mot de passe oublié' pour le réinitialiser.",
+    "keywords": ["sécurité", "mot de passe", "2fa", "authentification", "secure", "password"]
+  },
+  "product_listings": {
+    "title": "Comment les produits sont listés",
+    "content": "Les produits sur BizShoppy sont listés par plusieurs vendeurs. Chaque vendeur :\n\n1. Télécharge ses propres images et descriptions\n2. Fixe ses propres prix\n3. Gère ses propres stocks\n4. Traite ses commandes\n\nCela signifie que le même produit peut avoir des prix différents selon le vendeur. Comparez les offres pour trouver le meilleur prix !",
+    "keywords": ["produit", "produits", "listing", "offre", "prix", "vendor", "seller"]
+  },
+  "promotions": {
+    "title": "Promotions et offres en cours",
+    "content": "Consultez nos promotions actuelles :\n\n- 🎉 Réductions jusqu'à 50% sur catégories sélectionnées\n- 🎁 Livraison gratuite pour commandes > 50€\n- 💳 5% de cashback avec ClickToPay\n- ⭐ Programme de fidélité : 1% de points sur chaque achat\n- 🔔 Alertes prix : recevez les baisses de prix sur vos produits favoris\n\nSuivez nos réseaux sociaux pour les meilleures offres éclair !",
+    "keywords": ["promotion", "offre", "réduction", "discount", "soldes", "promotion en cours", "meilleur prix", "réduction", "cashback", "offre spéciale"]
+  },
+  "popular_categories": {
+    "title": "Catégories populaires et tendances",
+    "content": "Nos meilleures catégories ce mois-ci :\n\n📱 Électronique & Téléphones : Smartphones, accessoires, électroménagers\n👗 Mode & Vêtements : Vêtements, chaussures, accessoires de mode\n🏠 Maison & Décoration : Meubles, décoration, ustensiles de cuisine\n💄 Beauté & Santé : Cosmétiques, produits de soin, vitamines\n⚽ Sports & Loisirs : Équipement sportif, jeux, divertissement\n💍 Bijoux & Montres : Bijoux élégants, montres tendance\n🎮 Gaming & Tech : Consoles, jeux vidéo, équipement gaming\n\nPour découvrir plus, utilisez notre filtre 'Populaire' ou 'Tendance'.",
+    "keywords": ["catégorie", "populaire", "tendance", "meilleur vendu", "top vente", "électronique", "mode", "beauté", "sports", "bijoux"]
+  },
+  "recommended_sellers": {
+    "title": "Vendeurs recommandés et vérifiés",
+    "content": "Nos vendeurs partenaires premium offrent :\n\n✅ Vérification complète et notation 4.5+ étoiles\n✅ Livraison rapide et fiable\n✅ Service client excellent (réponse < 24h)\n✅ Produits authentiques garantis\n✅ Protection acheteur à 100%\n\nFiltre 'Vendeurs vérifiés' pour voir les meilleurs partenaires.\nChatbot peut vous recommander les vendeurs les mieux notés pour votre produit.",
+    "keywords": ["vendeur", "vérifié", "recommandé", "meilleur vendeur", "fiable", "avis", "notation", "top vendeur", "partenaire"]
+  },
+  "disputes_refunds": {
+    "title": "Litiges et remboursements avancés",
+    "content": "Processus en cas de litige :\n\n1️⃣ SIGNALER UN PROBLÈME (dans les 30 jours)\n   - Produit non reçu\n   - Produit endommagé ou défectueux\n   - Produit non conforme à la description\n   - Autre problème\n\n2️⃣ DISCUSSION AVEC LE VENDEUR (5 jours)\n   - Présentez les preuves (photos, communications)\n   - Le vendeur propose une solution\n   - Colis de retour gratuit si vendeur accepte\n\n3️⃣ ESCALADE SI NÉCESSAIRE (5 jours)\n   - Notre équipe examine le dossier\n   - Décision finale dans les 48h\n   - Remboursement versé sous 7 jours si approuvé\n\n4️⃣ PROTECTION ACHETEUR\n   - Remboursement intégral garanti\n   - Pas de frais si problème du vendeur\n   - Support prioritaire en cas de fraude\n\nNOS GARANTIES:\n✅ Garantie 100% acheteur sur tous les achats\n✅ Paiement sécurisé via ClickToPay\n✅ Assurance colis incluse\n✅ Résolution rapide des conflits",
+    "keywords": ["litige", "conflit", "réclamation", "problème", "remboursement", "défectueux", "endommagé", "non conforme", "protection acheteur", "garantie", "dispute"]
+  },
+  "quality_assurance": {
+    "title": "Assurance qualité et authentification",
+    "content": "BizShoppy garantit l'authenticité de tous les produits :\n\n🔍 VÉRIFICATION STRICTE:\n- Tous les vendeurs vérifiés et contrôlés\n- Produits authentiques uniquement\n- Photos réelles vérifiées\n- Certificats d'authentification pour articles de valeur\n\n❌ PRODUITS INTERDITS:\n- Contrefaçons et produits non authentiques\n- Produits dangereux ou illégaux\n- Articles volés ou suspects\n- Produits expirés ou usagés (sauf mention explicite)\n\n✅ NOS STANDARDS:\n- Notation obligatoire des vendeurs\n- Photos multiples requises\n- Descriptions détaillées avec spécifications\n- Avis vérifiés d'acheteurs\n\nEn cas de doute sur l'authenticité : 👉 contactez notre support immédiatement.",
+    "keywords": ["authentique", "qualité", "qualité assurance", "vérification", "authentification", "original", "contrefaçon", "faux", "vrai produit"]
+  }
+}
